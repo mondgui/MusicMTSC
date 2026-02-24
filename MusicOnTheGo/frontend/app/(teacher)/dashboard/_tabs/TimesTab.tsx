@@ -253,14 +253,14 @@ export default function TimesTab({ availability: initialAvailability }: Props) {
 
   return (
     <View style={styles.section}>
+      <Button
+        style={styles.addButton}
+        onPress={() => runIfLoggedIn(() => setDialogOpen(true))}
+      >
+        <Ionicons name="add-outline" size={18} color="white" style={{ marginRight: 8 }} />
+        <Text style={styles.addButtonText}>Add Available Time</Text>
+      </Button>
       <Dialog open={dialogOpen} onOpenChange={setDialogOpen}>
-        <Button
-          style={styles.addButton}
-          onPress={() => runIfLoggedIn(() => setDialogOpen(true))}
-        >
-          <Ionicons name="add-outline" size={18} color="white" style={{ marginRight: 8 }} />
-          <Text style={styles.addButtonText}>Add Available Time</Text>
-        </Button>
         <DialogContent>
           <DialogHeader>
             <DialogTitle>Add Availability</DialogTitle>
