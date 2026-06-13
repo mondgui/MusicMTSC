@@ -8,7 +8,7 @@
 
 # Native build folders (large; reduces "too many active changes" in IDE)
 # ios/ is committed so EAS Build can find Podfile; android/ stays ignored unless needed
-MusicOnTheGo/frontend/android/
+MusicMTSC/frontend/android/
 
 # Environment and secrets (never commit API keys, SendGrid, Cloudinary, etc.)
 .env

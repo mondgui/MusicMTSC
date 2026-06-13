@@ -5,13 +5,13 @@
 if [ -z "$1" ]; then
     echo "Usage: ./restore-file.sh <file-path>"
     echo ""
-    echo "Example: ./restore-file.sh MusicOnTheGo/frontend/app/(teacher)/_layout.tsx"
+    echo "Example: ./restore-file.sh MusicMTSC/frontend/app/(teacher)/_layout.tsx"
     echo ""
     echo "Available files to restore:"
-    echo "  1. MusicOnTheGo/frontend/app/(teacher)/_layout.tsx"
-    echo "  2. MusicOnTheGo/frontend/app/(teacher)/dashboard.tsx (deleted)"
-    echo "  3. MusicOnTheGo/frontend/app/register-student.tsx"
-    echo "  4. MusicOnTheGo/frontend/app/register-teacher.tsx"
+    echo "  1. MusicMTSC/frontend/app/(teacher)/_layout.tsx"
+    echo "  2. MusicMTSC/frontend/app/(teacher)/dashboard.tsx (deleted)"
+    echo "  3. MusicMTSC/frontend/app/register-student.tsx"
+    echo "  4. MusicMTSC/frontend/app/register-teacher.tsx"
     exit 1
 fi
 
